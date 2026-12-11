@@ -5,7 +5,7 @@
 
 <img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=D9BED1&height=120&section=header" alt="header"/> 
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&width=435&lines=Hi+i+am+Althia+Grace+Gimarino!;3rd+Year+BSCS+Student;University+Of+Mindanao-Main" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&width=435&lines=Hi+i+am+Althia+Grace+Gimarino!;4th+Year+BSCS+Student;University+Of+Mindanao-Main" alt="Typing SVG" /></a>
 
 <!--
     Your own Terminal GIF can be created here -> https://www.terminalgif.com
